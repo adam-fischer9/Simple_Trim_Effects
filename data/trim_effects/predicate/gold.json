@@ -1,0 +1,20 @@
+{
+  "condition": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "equipment": {
+      "head": {
+        "predicates": { "minecraft:trim": { "material": "minecraft:gold" } }
+      },
+      "chest": {
+        "predicates": { "minecraft:trim": { "material": "minecraft:gold" } }
+      },
+      "legs": {
+        "predicates": { "minecraft:trim": { "material": "minecraft:gold" } }
+      },
+      "feet": {
+        "predicates": { "minecraft:trim": { "material": "minecraft:gold" } }
+      }
+    }
+  }
+}
